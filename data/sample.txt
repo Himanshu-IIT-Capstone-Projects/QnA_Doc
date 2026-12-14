@@ -1,0 +1,38 @@
+MARVEL CONTEST OF CHAMPIONS (MCOC) - OFFICIAL DOWNLOAD & INSTALLATION GUIDE
+=============================================================================
+Developer: Kabam Games, Inc.
+Genre: Arcade / Action-Adventure / 1v1 Fighting RPG
+Pricing: Free-to-Play (with optional in-app purchases)
+Latest Version Referenced: 59.1.0 (Empire of Doom Saga)
+
+1. OFFICIAL DOWNLOAD PLATFORMS & LINKS
+--------------------------------------
+* Official Website (All Platforms): https://playcontestofchampions.com/
+* Android (Google Play Store): https://play.google.com/store/apps/details?id=com.kabam.marvelbattle
+* iOS & iPadOS (Apple App Store): https://apps.apple.com/us/app/marvel-contest-of-champions/id896112560
+* PC (Native PC Download & Steam): Available via the official website (https://playcontestofchampions.com/) and Steam (search "Marvel Contest of Champions").
+
+2. PLATFORM REQUIREMENTS & STORAGE DETAILS
+------------------------------------------
+* Android:
+  - Package Name: com.kabam.marvelbattle
+  - Approximate Size: ~2.09 GB - 2.39 GB (plus additional in-game asset downloads)
+  - OS Requirement: Android 10.0 or higher (varies by device architecture)
+
+* iOS / iPadOS:
+  - Approximate Size: ~2.5 GB
+  - OS Requirement: iOS 15.0 or higher
+  - Age Rating: 13+
+
+* PC (Windows / Steam):
+  - Supports cross-platform progression with your Kabam ID (carry over your roster and progress between mobile and PC).
+
+3. HOW TO INSTALL & SYNC YOUR ACCOUNT
+-------------------------------------
+Step 1: Download the game strictly from one of the official storefronts listed above to ensure account safety and automatic updates.
+Step 2: Launch the game and complete the initial tutorial fights.
+Step 3: Create or log in to your Kabam ID in the in-game Settings menu (gear icon) to save your progress and enable cross-platform play across Android, iOS, and PC.
+
+4. SECURITY NOTE
+----------------
+Avoid downloading modified APKs or third-party scripts, as Kabam enforces strict anti-cheat policies that can result in permanent account bans.
