@@ -18,7 +18,7 @@ in `data/`.
 
 # Running Project Test Cases by file:
 <div style="width:80%">
-  <img src="./images/TestCase-c2.gif.gif" />
+  <img src="./images/TestCase-c2.gif" />
 </div>
 
 
